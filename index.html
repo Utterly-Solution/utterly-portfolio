@@ -111,6 +111,20 @@ section{padding:96px 0}
 
 .proj.wide{display:grid;grid-template-columns:1fr 1fr}
 .proj.wide .browser{border-bottom:0;border-right:2px solid var(--ink)}
+/* ads results */
+.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ad{background:#fff;border:2px solid var(--ink);border-radius:28px;padding:30px 28px;display:flex;flex-direction:column;gap:6px;transition:transform .25s,box-shadow .25s}
+.ad:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 0 var(--ink)}
+.ad .src{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--purple)}
+.ad .src i{width:8px;height:8px;border-radius:50%;background:var(--purple)}
+.ad h3{font-size:24px;margin:8px 0 2px}
+.ad .who{font-size:14px;color:var(--muted);margin-bottom:14px}
+.ad .big{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(46px,5vw,62px);letter-spacing:-.04em;line-height:1}
+.ad .big small{display:block;font-family:Inter,sans-serif;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.ad ul{list-style:none;margin-top:18px;border-top:1.5px solid var(--line);padding-top:14px;display:grid;gap:8px}
+.ad li{display:flex;justify-content:space-between;font-size:14px;color:var(--muted)}
+.ad li b{color:var(--ink);font-weight:700}
+.note{margin-top:22px;font-size:14px;color:var(--muted);text-align:center}
 /* proof */
 .proof{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;background:var(--soft);border:2px solid var(--ink);border-radius:36px;padding:clamp(24px,4vw,48px)}
 .proof .img{border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff;box-shadow:8px 8px 0 0 var(--purple)}
@@ -144,6 +158,7 @@ footer a:hover{color:var(--purple)}
 @media(max-width:900px){
   .work,.steps{grid-template-columns:1fr}
   .proof{grid-template-columns:1fr}
+  .ads{grid-template-columns:1fr}
   .proj.wide{grid-template-columns:1fr}
   .proj.wide .browser{border-right:0;border-bottom:2px solid var(--ink)}
   section{padding:68px 0}
@@ -251,6 +266,52 @@ footer a:hover{color:var(--purple)}
         <div class="body" style="justify-content:center"><span class="tag">Transport &middot; Netherlands</span><h3>Timeless Transport</h3><p>Dutch-language transport and delivery site, built for local customers.</p><span class="go">Visit site &rarr;</span></div>
       </a>
     </div>
+  </div>
+</section>
+
+<section id="ads" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="label">Meta Ads results</span>
+      <h2>Small budgets, real numbers.</h2>
+      <p>Pulled straight from live Meta ad accounts we manage. No mock-ups, no borrowed screenshots.</p>
+    </div>
+    <div class="ads">
+      <div class="ad">
+        <span class="src"><i></i>Meta Ads &middot; Lead gen</span>
+        <h3>RDT Care Services</h3>
+        <div class="who">Home care, Maryland &amp; DC</div>
+        <div class="big">$15.84<small>Cost per lead</small></div>
+        <ul>
+          <li>Leads <b>4</b></li>
+          <li>Click-through rate <b>4.9%</b></li>
+          <li>Total spend <b>$63</b></li>
+        </ul>
+      </div>
+      <div class="ad">
+        <span class="src"><i></i>Meta Ads &middot; Traffic</span>
+        <h3>Utterly Solutions</h3>
+        <div class="who">Our own campaign</div>
+        <div class="big">$0.06<small>Cost per link click</small></div>
+        <ul>
+          <li>Link clicks <b>1,165</b></li>
+          <li>Impressions <b>24.6K</b></li>
+          <li>Total spend <b>$64</b></li>
+        </ul>
+      </div>
+      <div class="ad">
+        <span class="src"><i></i>Meta Ads &middot; Messages</span>
+        <h3>E-commerce client</h3>
+        <div class="who">Online store, Messenger campaign</div>
+        <div class="big">83<small>Chats started</small></div>
+        <ul>
+          <li>People reached <b>34K</b></li>
+          <li>Clicks <b>1,117</b></li>
+          <li>Landing page views <b>169</b></li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Figures from Meta Ads Manager, lifetime of each account. Google Ads results coming soon.</p>
   </div>
 </section>
 
