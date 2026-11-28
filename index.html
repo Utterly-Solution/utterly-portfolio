@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utterly Solutions | White-label partner for agencies</title>
+<meta name="description" content="Utterly Solutions takes on websites, Google Ads and local SEO work for agencies, under your brand, at fair rates and with quick turnaround.">
+<link rel="icon" href="https://utterlysolutions.com/LOGO.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBFAFE; --ink:#0F0529; --muted:#5f5878; --purple:#9835E5; --purple-d:#7d22c9;
+  --lilac:#C9A2F2; --soft:#F2EAFC; --line:#E4DCF2; --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:900;letter-spacing:-.035em;line-height:.97}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* ---------- buttons, chips, pills ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;padding:15px 28px;border-radius:100px;border:2px solid var(--ink);text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s,color .2s;white-space:nowrap}
+.btn-primary{background:var(--purple);color:#fff;box-shadow:0 0 0 0 var(--ink)}
+.btn-primary:hover{transform:translate(-3px,-3px);box-shadow:4px 4px 0 0 var(--ink)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn .arr{transition:transform .2s}
+.btn:hover .arr{transform:translateX(4px)}
+.pill{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:#fff;border:1.5px solid var(--line);padding:9px 18px;border-radius:100px;color:var(--muted)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--purple);box-shadow:0 0 0 4px rgba(152,53,229,.18)}
+.label{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:1.5px solid var(--ink);border-radius:100px;padding:8px 20px;color:var(--ink)}
+.chip{display:inline-block;background:var(--purple);color:#fff;border:3px solid var(--ink);border-radius:100px;box-shadow:6px 6px 0 0 var(--ink);padding:0 .3em .06em;transform:rotate(-3deg);margin:.06em 0}
+.outline{color:var(--bg);-webkit-text-stroke:2.5px var(--ink)}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:20;background:rgba(251,250,254,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+nav.scrolled{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo img{height:40px;width:auto}
+nav .btn{padding:11px 22px;font-size:14px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:56px 0 40px}
+.hero:before{content:"";position:absolute;inset:-120px -10% auto auto;width:640px;height:640px;background:radial-gradient(circle,rgba(152,53,229,.18),transparent 65%);pointer-events:none;z-index:-1}
+.hero h1{font-size:clamp(46px,8.4vw,108px);margin:28px 0 30px;max-width:1000px}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:640px}
+.hero p strong{color:var(--ink);font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.scrollhint{display:flex;align-items:center;gap:12px;margin-top:56px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.mouse{width:20px;height:32px;border:1.5px solid var(--muted);border-radius:12px;position:relative}
+.mouse:after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;background:var(--purple);border-radius:2px;animation:wheel 1.6s infinite}
+@keyframes wheel{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(9px)}}
+
+/* ---------- marquee ---------- */
+.marquee{padding:34px 0 60px;overflow:hidden;user-select:none}
+.track{display:flex;width:max-content;animation:scroll 38s linear infinite}
+.track.rev{animation-direction:reverse;animation-duration:44s}
+.track span{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.035em;font-size:clamp(40px,6vw,76px);line-height:1.15;white-space:nowrap;padding-right:.35em}
+.track .star{color:var(--purple)}
+.track.rev span:not(.star){color:var(--bg);-webkit-text-stroke:2px var(--ink)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- dark statement ---------- */
+.statement{background:var(--ink);color:#fff;border-radius:40px;padding:clamp(48px,8vw,110px) clamp(24px,5vw,72px);position:relative;overflow:hidden}
+.statement:after{content:"";position:absolute;right:-160px;bottom:-200px;width:520px;height:520px;background:radial-gradient(circle,rgba(152,53,229,.45),transparent 65%)}
+.statement h2{font-size:clamp(34px,5.4vw,66px);max-width:900px;position:relative;z-index:1}
+.statement h2 .lilac{color:var(--lilac)}
+.statement p{color:#c9bfe0;font-size:18px;max-width:620px;margin-top:28px;position:relative;z-index:1}
+
+/* ---------- sections ---------- */
+section{padding:96px 0}
+.head{text-align:center;max-width:760px;margin:0 auto 56px}
+.head h2{font-size:clamp(38px,6vw,74px);margin:20px 0 18px}
+.head p{color:var(--muted);font-size:18px}
+
+/* services: stacked cards */
+.stack{display:grid;gap:22px}
+.svc{background:#fff;border:1.5px solid var(--line);border-radius:36px;padding:clamp(36px,5vw,64px) 28px;text-align:center;box-shadow:0 30px 60px -40px rgba(15,5,41,.25)}
+.svc:nth-child(2){background:var(--soft)}
+.svc:nth-child(3){background:var(--ink);color:#fff;border-color:var(--ink)}
+.svc:nth-child(3) .label{color:#fff;border-color:#fff}
+.svc:nth-child(3) p{color:#c9bfe0}
+.svc h3{font-size:clamp(44px,7vw,88px);margin:22px 0 16px}
+.svc p{color:var(--muted);font-size:17px;max-width:560px;margin:0 auto}
+
+/* work grid */
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.proj{background:#fff;border:2px solid var(--ink);border-radius:28px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.proj:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 0 var(--ink)}
+.browser{border-bottom:2px solid var(--ink);background:var(--soft)}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:2px solid var(--ink);background:#fff}
+.bar i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink)}
+.bar i:nth-child(1){background:var(--purple)}
+.bar em{font-style:normal;font-size:12px;color:var(--muted);margin-left:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot{aspect-ratio:16/10;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shot.text{display:grid;place-items:center;background:var(--ink);color:#fff;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(26px,3vw,36px);letter-spacing:-.03em;text-align:center;padding:24px;line-height:1.05}
+.shot.text span{color:var(--lilac)}
+.proj .body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.tag{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--purple)}
+.proj h3{font-size:28px;margin:10px 0 10px}
+.proj p{font-size:15px;color:var(--muted);flex:1}
+.go{margin-top:18px;font-weight:600;font-size:14px;display:inline-flex;gap:8px}
+
+.proj.wide{display:grid;grid-template-columns:1fr 1fr}
+.proj.wide .browser{border-bottom:0;border-right:2px solid var(--ink)}
+/* proof */
+.proof{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;background:var(--soft);border:2px solid var(--ink);border-radius:36px;padding:clamp(24px,4vw,48px)}
+.proof .img{border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff;box-shadow:8px 8px 0 0 var(--purple)}
+.proof h3{font-size:clamp(32px,4vw,48px);margin:18px 0 14px}
+.proof p{color:var(--muted)}
+.figs{display:flex;gap:36px;margin-top:26px}
+.figs b{display:block;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(40px,5vw,56px);letter-spacing:-.04em;line-height:1}
+.figs span{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:#fff;border:1.5px solid var(--line);border-radius:28px;padding:34px 30px}
+.step .n{font-family:Archivo,sans-serif;font-weight:900;font-size:64px;line-height:1;letter-spacing:-.05em;color:var(--bg);-webkit-text-stroke:2px var(--purple)}
+.step h3{font-size:28px;margin:18px 0 10px}
+.step p{color:var(--muted);font-size:15px}
+
+/* contact */
+.contact{background:var(--purple);border:3px solid var(--ink);border-radius:40px;box-shadow:10px 10px 0 0 var(--ink);padding:clamp(48px,7vw,96px) 28px;text-align:center;color:#fff}
+.contact h2{font-size:clamp(38px,6.2vw,80px);max-width:880px;margin:0 auto 22px}
+.contact p{font-size:18px;color:#f1e6fd;max-width:560px;margin:0 auto}
+.contact .cta{justify-content:center}
+.contact .btn-primary{background:#fff;color:var(--ink)}
+.contact .btn-ghost{color:#fff;border-color:#fff}
+.contact .btn-ghost:hover{background:#fff;color:var(--ink)}
+
+footer{padding:48px 0 56px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;font-size:14px;color:var(--muted)}
+footer a{text-decoration:none;font-weight:600;color:var(--ink)}
+footer a:hover{color:var(--purple)}
+
+@media(max-width:900px){
+  .work,.steps{grid-template-columns:1fr}
+  .proof{grid-template-columns:1fr}
+  .proj.wide{grid-template-columns:1fr}
+  .proj.wide .browser{border-right:0;border-bottom:2px solid var(--ink)}
+  section{padding:68px 0}
+  .chip{box-shadow:4px 4px 0 0 var(--ink);border-width:2.5px}
+  .outline{-webkit-text-stroke:1.8px var(--ink)}
+  .track.rev span:not(.star){-webkit-text-stroke:1.5px var(--ink)}
+}
+@media(prefers-reduced-motion:reduce){
+  .track{animation:none}
+  .mouse:after{animation:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="logo" href="https://utterlysolutions.com" aria-label="Utterly Solutions home"><img src="https://utterlysolutions.com/LOGO.png" alt="Utterly Solutions"></a>
+    <a class="btn btn-primary" href="mailto:Info@utterlysolutions.com?subject=Overflow%20work">Let's talk <span class="arr">&rarr;</span></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="pill"><span class="dot"></span>White-label partner for agencies</span>
+    <h1>Your overflow,<br><span class="chip">handled</span> under<br><span class="outline">your brand.</span></h1>
+    <p>When your agency gets busy, we take on <strong>websites, Google Ads and local SEO</strong> for your clients, at fair rates and with quick turnaround. Your client sees your name, not ours.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="mailto:Info@utterlysolutions.com?subject=Overflow%20work">Send us a project <span class="arr">&rarr;</span></a>
+      <a class="btn btn-ghost" href="#work">See our work</a>
+    </div>
+    <div class="scrollhint"><span class="mouse"></span>Scroll &mdash; see the work</div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Websites</span><span class="star">&#10033;</span><span>Google Ads</span><span class="star">&#10033;</span><span>Local SEO</span><span class="star">&#10033;</span><span>White-label</span><span class="star">&#10033;</span>
+    <span>Websites</span><span class="star">&#10033;</span><span>Google Ads</span><span class="star">&#10033;</span><span>Local SEO</span><span class="star">&#10033;</span><span>White-label</span><span class="star">&#10033;</span>
+  </div>
+  <div class="track rev">
+    <span>Your brand</span><span class="star">&#10022;</span><span>Our hands</span><span class="star">&#10022;</span><span>Your margin</span><span class="star">&#10022;</span>
+    <span>Your brand</span><span class="star">&#10022;</span><span>Our hands</span><span class="star">&#10022;</span><span>Your margin</span><span class="star">&#10022;</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="statement">
+    <h2>You win the clients.<br>We quietly build the work &mdash; <span class="lilac">so you never have to turn a project down.</span></h2>
+    <p>Websites, campaigns and local SEO, delivered under your agency's name. No hand-offs to your client, no surprises, just work you're proud to put your logo on.</p>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <span class="label">What we take off your plate</span>
+      <h2>Three things we do well.</h2>
+      <p>Pick one or all three. You keep the client relationship; we do the work.</p>
+    </div>
+    <div class="stack">
+      <div class="svc"><span class="label">01 &mdash; Build</span><h3>Websites</h3><p>Fast, mobile-friendly sites built around calls and quote requests, from one-page builds to full multi-page business sites.</p></div>
+      <div class="svc"><span class="label">02 &mdash; Advertise</span><h3>Google Ads</h3><p>Campaign setup, tracking and ongoing management, with clear reporting so your client can see where the budget went.</p></div>
+      <div class="svc"><span class="label">03 &mdash; Get found</span><h3>Local SEO</h3><p>Google Business Profile, local pages and on-site SEO that help service businesses show up when people search nearby.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="label">Recent work</span>
+      <h2>Real sites, live right now.</h2>
+      <p>A few of the websites we've built for service businesses. Click any card to open the live site.</p>
+    </div>
+    <div class="work">
+      <a class="proj" href="https://natacleanluxe.com/" target="_blank" rel="noopener">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><em>natacleanluxe.com</em></div><div class="shot"><img src="img/nata.jpg" alt="Nata Clean Luxe website" loading="lazy"></div></div>
+        <div class="body"><span class="tag">Cleaning &middot; Canada</span><h3>Nata Clean Luxe</h3><p>Fixed-price cleaning services across Mississauga and Toronto, with click-to-call and WhatsApp.</p><span class="go">Visit site &rarr;</span></div>
+      </a>
+      <a class="proj" href="https://rdtcareservices.com/" target="_blank" rel="noopener">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><em>rdtcareservices.com</em></div><div class="shot"><img src="img/rdt.jpg" alt="RDT Care Services website" loading="lazy"></div></div>
+        <div class="body"><span class="tag">Home care &middot; USA</span><h3>RDT Care Services</h3><p>Home care for seniors and adults across Maryland, Washington DC and Virginia.</p><span class="go">Visit site &rarr;</span></div>
+      </a>
+      <a class="proj" href="https://trendylisacollection.com/" target="_blank" rel="noopener">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><em>trendylisacollection.com</em></div><div class="shot"><img src="img/trendy.jpg" alt="Trendy Lisa Collection website" loading="lazy"></div></div>
+        <div class="body"><span class="tag">Beauty salon &middot; USA</span><h3>Trendy Lisa Collection</h3><p>Hair braiding salon in Laurel, MD, built for bookings and local search.</p><span class="go">Visit site &rarr;</span></div>
+      </a>
+      <a class="proj" href="https://rockabyebabynewborn.com/" target="_blank" rel="noopener">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><em>rockabyebabynewborn.com</em></div><div class="shot text"><div>Rockabye Baby<br><span>Newborn Care</span></div></div></div>
+        <div class="body"><span class="tag">Newborn care &middot; USA</span><h3>Rockabye Baby</h3><p>Overnight newborn care and postpartum doula services across Maryland, DC and Northern Virginia.</p><span class="go">Visit site &rarr;</span></div>
+      </a>
+      <a class="proj" href="https://heroicsolutions.net/" target="_blank" rel="noopener">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><em>heroicsolutions.net</em></div><div class="shot"><img src="img/heroic.jpg" alt="Heroic Solutions website" loading="lazy"></div></div>
+        <div class="body"><span class="tag">Freight brokerage &middot; USA</span><h3>Heroic Solutions</h3><p>Freight brokerage site with separate quote and carrier sign-up paths.</p><span class="go">Visit site &rarr;</span></div>
+      </a>
+      <a class="proj" href="https://pridelogisticsfirm.com/" target="_blank" rel="noopener">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><em>pridelogisticsfirm.com</em></div><div class="shot"><img src="img/pride.jpg" alt="Pride Logistics Firm website" loading="lazy"></div></div>
+        <div class="body"><span class="tag">Logistics &middot; USA</span><h3>Pride Logistics Firm</h3><p>Freight, courier and rentals, with quote, phone and email in the first screen.</p><span class="go">Visit site &rarr;</span></div>
+      </a>
+    </div>
+    <div style="margin-top:24px">
+      <a class="proj wide" href="https://timelesstransport.nl/" target="_blank" rel="noopener">
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><em>timelesstransport.nl</em></div><div class="shot"><img src="img/timeless.jpg" alt="Timeless Transport website" loading="lazy"></div></div>
+        <div class="body" style="justify-content:center"><span class="tag">Transport &middot; Netherlands</span><h3>Timeless Transport</h3><p>Dutch-language transport and delivery site, built for local customers.</p><span class="go">Visit site &rarr;</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="proof">
+      <div class="img"><img src="img/search-console.png" alt="Google Search Console report showing 605 clicks and 20.5K impressions over 6 months" loading="lazy"></div>
+      <div>
+        <span class="label">Search results</span>
+        <h3>Organic traffic you can see in the numbers.</h3>
+        <p>A Google Search Console report from one of our client sites, covering the last 6 months.</p>
+        <div class="figs">
+          <div><b>605</b><span>Clicks</span></div>
+          <div><b>20.5K</b><span>Impressions</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="label">How it works</span>
+      <h2>Simple to plug in.</h2>
+      <p>No long contracts before you've seen how we work.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Send the brief</h3><p>Tell us what your client needs and when. We reply with a clear quote and timeline.</p></div>
+      <div class="step"><div class="n">02</div><h3>We build it</h3><p>We work under your brand and keep you updated. Nothing goes out with our name on it.</p></div>
+      <div class="step"><div class="n">03</div><h3>You deliver</h3><p>You hand it to your client and keep the relationship and the margin.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Got a project that won't fit this week?</h2>
+      <p>Send it over and we'll tell you honestly whether we can take it, how long it will take and what it will cost.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:Info@utterlysolutions.com?subject=Overflow%20work">Email us <span class="arr">&rarr;</span></a>
+        <a class="btn btn-ghost" href="https://calendly.com/hassan_javid/google-growth-call" target="_blank" rel="noopener">Book a call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="y">2026</span> Utterly Solutions</span>
+    <span><a href="mailto:Info@utterlysolutions.com">Info@utterlysolutions.com</a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/company/utterly-solutions" target="_blank" rel="noopener">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="https://utterlysolutions.com">utterlysolutions.com</a></span>
+  </div>
+</footer>
+
+<script>
+  var n=document.getElementById('nav');
+  window.addEventListener('scroll',function(){n.classList.toggle('scrolled',window.scrollY>10)},{passive:true});
+  document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
